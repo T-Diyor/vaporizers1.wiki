@@ -1,0 +1,3 @@
+Vaporizers
+ Average heat-up time is about 2 to 3 minutes, and the [Vaporizers](https://www.ejuiceworldwide.com)temperature could go from as low as 104 degree Fahrenheit to 400 degree Fahrenheit. Meanwhile, cooling down time is also fast, about 2 minutes each time.Released to the mass market in 2008 by the renowned Canadian vaporizer manufacturer, Arizer, the Extreme Q Vaporizer easily won customers’ heart by giving better, user-friendly unit design, faster heat up time and a range of other useful features that were not available in the previous models. With upgraded unit that is equipped with triple heat sensors, well-designed remote controller and an AC adapter, the Extreme Q Vaporizer offers easy controlling and
+
